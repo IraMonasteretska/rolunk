@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -26,14 +26,14 @@
                     <div class="header__nav" id="header-menu">
                         <nav aria-label="Főmenü">
                             <ul>
-                                <li><a href="#">Hitelközvetítés</a></li>
-                                <li><a href="#">Energetikai felújítás</a></li>
-                                <li><a href="#">Ügyvédi segítség</a></li>
+                                <li><a href="service-1.html">Hitelközvetítés</a></li>
+                                <li><a href="service-2.html">Energetikai felújítás</a></li>
+                                <li><a href="service-3.html">Ügyvédi segítség</a></li>
                                 <li><a href="#">Rólunk</a></li>
                                 <li><a href="#">Cikkek</a></li>
                             </ul>
                         </nav>
-                        <a href="#" class="green-btn">
+                        <a href="#kapcsolat" class="green-btn">
                             Vegye fel velünk a kapcsolatot
                         </a>
                     </div>
@@ -55,7 +55,7 @@
                                 Hitelközvetítés, energetikai felújítási támogatások és ügyvédi<br> segítség egy helyen.
                             </p>
                             <div class="btngroup">
-                                <a href="#" class="green-btn">
+                                <a href="#kapcsolat" class="green-btn">
                                     Ingyenes kapcsolatfelvétel
                                     <img src="img/general/arrow-btn.svg" alt="Arrow">
                                 </a>
@@ -301,7 +301,7 @@
                 </div>
             </section>
 
-            <section class="contacts bg-gradient">
+            <section class="contacts bg-gradient" id="kapcsolat">
                 <div class="container">
                     <div class="row contacts__row">
                         <div class="col-lg-5">
@@ -318,19 +318,19 @@
                                 <ul class="contacts__benefits">
                                     <li>
                                         <span class="contacts__benefits-icon">
-                                            <img src="img/home/contacts-ic1.svg" alt="" width="24" height="24">
+                                            <img src="img/home/contact-icon1.svg" alt="">
                                         </span>
                                         Ingyenes konzultáció
                                     </li>
                                     <li>
                                         <span class="contacts__benefits-icon">
-                                            <img src="img/home/contacts-ic2.svg" alt="" width="24" height="24">
+                                            <img src="img/home/contact-icon2.svg" alt="">
                                         </span>
                                         Gyors visszajelzés
                                     </li>
                                     <li>
                                         <span class="contacts__benefits-icon">
-                                            <img src="img/home/contacts-ic3.svg" alt="" width="24" height="24">
+                                            <img src="img/home/contact-icon3.svg" alt="">
                                         </span>
                                         Személyre szabott megoldás
                                     </li>
@@ -369,10 +369,11 @@
                                     <label for="contact-topic">Miben segíthetünk? <span
                                             class="contacts-form__req">*</span></label>
                                     <select id="contact-topic" name="topic" required>
-                                        <option value="" selected disabled>Válasszon a listából</option>
-                                        <option value="hitel">Hitelközvetítés</option>
-                                        <option value="energetikai">Energetikai felújítás</option>
-                                        <option value="ugyved">Ügyvédi segítség</option>
+                                        <option value="0" selected>Hitelközvetítés (vásárlási és építési)</option>
+                                        <option value="1">Wekerle+ Családi Ház Program magánszemélyeknek</option>
+                                        <option value="2">Wekerle+ Társasházi és Panel Program</option>
+                                        <option value="3">Ügyvédi segítség</option>
+                                        <option value="4">Egyéb</option>
                                     </select>
                                 </div>
                                 <div class="contacts-form__field">
@@ -382,7 +383,7 @@
                                 </div>
                                 <div class="contacts-form__check">
                                     <input type="checkbox" id="contact-privacy" name="privacy" required>
-                                    <label for="contact-privacy">Elfogadom az adatvédelmi tájékoztatót. <span
+                                    <label for="contact-privacy">Elfogadom az <a href="#">adatvédelmi tájékoztatót</a>. <span
                                             class="contacts-form__req">*</span></label>
                                 </div>
                                 <button type="submit" class="green-btn contacts-form__submit">
@@ -410,11 +411,9 @@
                         <div class="col-lg-8">
                             <div class="faq__content">
                                 <div class="faq-item is-open">
-                                    <button type="button" class="faq-item__trigger" id="faq-trigger-1"
-                                        aria-expanded="true" aria-controls="faq-panel-1">
-                                        <span class="faq-item__title">Mi az a Wekerle Plusz program?</span>
-                                        <span class="faq-item__icon" aria-hidden="true"></span>
-                                    </button>
+                                    <h3 class="faq-item__title"><button type="button" class="faq-item__trigger" id="faq-trigger-1"
+                                        aria-expanded="true" aria-controls="faq-panel-1">Mi az a Wekerle Plusz program? <span class="faq-item__icon" aria-hidden="true"></span>
+                                    </button></h3>
                                     <div class="faq-item__panel" id="faq-panel-1" role="region"
                                         aria-labelledby="faq-trigger-1">
                                         <div class="faq-item__body">
@@ -428,11 +427,9 @@
                                     </div>
                                 </div>
                                 <div class="faq-item">
-                                    <button type="button" class="faq-item__trigger" id="faq-trigger-2"
-                                        aria-expanded="false" aria-controls="faq-panel-2">
-                                        <span class="faq-item__title">Mikortól igényelhető a Wekerle Plusz?</span>
-                                        <span class="faq-item__icon" aria-hidden="true"></span>
-                                    </button>
+                                    <h3 class="faq-item__title"><button type="button" class="faq-item__trigger" id="faq-trigger-2"
+                                        aria-expanded="false" aria-controls="faq-panel-2">Mikortól igényelhető a Wekerle Plusz? <span class="faq-item__icon" aria-hidden="true"></span>
+                                    </button></h3>
                                     <div class="faq-item__panel" id="faq-panel-2" role="region"
                                         aria-labelledby="faq-trigger-2">
                                         <div class="faq-item__body">
@@ -443,11 +440,9 @@
                                     </div>
                                 </div>
                                 <div class="faq-item">
-                                    <button type="button" class="faq-item__trigger" id="faq-trigger-3"
-                                        aria-expanded="false" aria-controls="faq-panel-3">
-                                        <span class="faq-item__title">Mik a Wekerle Plusz feltételei?</span>
-                                        <span class="faq-item__icon" aria-hidden="true"></span>
-                                    </button>
+                                    <h3 class="faq-item__title"><button type="button" class="faq-item__trigger" id="faq-trigger-3"
+                                        aria-expanded="false" aria-controls="faq-panel-3">Mik a Wekerle Plusz feltételei? <span class="faq-item__icon" aria-hidden="true"></span>
+                                    </button></h3>
                                     <div class="faq-item__panel" id="faq-panel-3" role="region"
                                         aria-labelledby="faq-trigger-3">
                                         <div class="faq-item__body">
@@ -467,12 +462,10 @@
                                     </div>
                                 </div>
                                 <div class="faq-item">
-                                    <button type="button" class="faq-item__trigger" id="faq-trigger-4"
-                                        aria-expanded="false" aria-controls="faq-panel-4">
-                                        <span class="faq-item__title">Mennyi idő alatt folyósítják a Wekerle Plusz
-                                            hitelt?</span>
-                                        <span class="faq-item__icon" aria-hidden="true"></span>
-                                    </button>
+                                    <h3 class="faq-item__title"><button type="button" class="faq-item__trigger" id="faq-trigger-4"
+                                        aria-expanded="false" aria-controls="faq-panel-4">Mennyi idő alatt folyósítják a Wekerle Plusz
+                                            hitelt? <span class="faq-item__icon" aria-hidden="true"></span>
+                                    </button></h3>
                                     <div class="faq-item__panel" id="faq-panel-4" role="region"
                                         aria-labelledby="faq-trigger-4">
                                         <div class="faq-item__body">
@@ -484,12 +477,10 @@
                                     </div>
                                 </div>
                                 <div class="faq-item">
-                                    <button type="button" class="faq-item__trigger" id="faq-trigger-5"
-                                        aria-expanded="false" aria-controls="faq-panel-5">
-                                        <span class="faq-item__title">Valóban ingyenes a hitelközvetítés és a pályázati
-                                            ügyintézés?</span>
-                                        <span class="faq-item__icon" aria-hidden="true"></span>
-                                    </button>
+                                    <h3 class="faq-item__title"><button type="button" class="faq-item__trigger" id="faq-trigger-5"
+                                        aria-expanded="false" aria-controls="faq-panel-5">Valóban ingyenes a hitelközvetítés és a pályázati
+                                            ügyintézés? <span class="faq-item__icon" aria-hidden="true"></span>
+                                    </button></h3>
                                     <div class="faq-item__panel" id="faq-panel-5" role="region"
                                         aria-labelledby="faq-trigger-5">
                                         <div class="faq-item__body">
@@ -501,12 +492,10 @@
                                     </div>
                                 </div>
                                 <div class="faq-item">
-                                    <button type="button" class="faq-item__trigger" id="faq-trigger-6"
-                                        aria-expanded="false" aria-controls="faq-panel-6">
-                                        <span class="faq-item__title">Jár bármilyen kötelezettséggel a
-                                            kapcsolatfelvétel?</span>
-                                        <span class="faq-item__icon" aria-hidden="true"></span>
-                                    </button>
+                                    <h3 class="faq-item__title"><button type="button" class="faq-item__trigger" id="faq-trigger-6"
+                                        aria-expanded="false" aria-controls="faq-panel-6">Jár bármilyen kötelezettséggel a
+                                            kapcsolatfelvétel? <span class="faq-item__icon" aria-hidden="true"></span>
+                                    </button></h3>
                                     <div class="faq-item__panel" id="faq-panel-6" role="region"
                                         aria-labelledby="faq-trigger-6">
                                         <div class="faq-item__body">
@@ -517,7 +506,7 @@
                                 </div>
                             </div>
                             <div class="faq-bottom">
-                                <a href="#" class="green-btn">Ingyenes kapcsolatfelvétel</a>
+                                <a href="#kapcsolat" class="green-btn">Ingyenes kapcsolatfelvétel</a>
                             </div>
                         </div>
                     </div>

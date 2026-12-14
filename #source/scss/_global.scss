@@ -1,6 +1,16 @@
-body,
 html {
     height: 100%;
+    scroll-behavior: smooth;
+}
+
+body {
+    height: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
 }
 
 * {
@@ -30,7 +40,7 @@ body {
     }
 }
 
-@media(min-width:1500px) {
+@media(min-width:1400px) {
     .container {
         max-width: 1264px;
     }
